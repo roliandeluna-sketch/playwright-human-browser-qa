@@ -1,0 +1,12 @@
+{
+  "name": "playwright-human-browser-qa",
+  "version": "1.0.0",
+  "description": "Playwright human browser QA",
+  "main": "human-browser-qa.js",
+  "scripts": {
+    "start": "node human-browser-qa.js"
+  },
+  "dependencies": {
+    "playwright": "^1.55.0"
+  }
+}
